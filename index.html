@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZENCOMP</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="img/logo-transparant.png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+                <div class="logo">
+            <div class="logo-circle">
+                <img src="img/logos.png" alt="Company Logo" class="logo-image">
+            </div>
+            <div class="company-name">
+                <h1>ZENCOMP</h1>
+                <p>Technology Solutions</p>
+            </div>
+            <div class="user-name-display">
+                <span id="header-user-name">Guest</span>
+                <button id="editUserName" class="edit-name-btn" title="Ubah Nama">
+                    <i class="fas fa-edit"></i>
+                </button>
+            </div>
+        </div>
+        <nav class="navigation">
+            <a href="#home" class="nav-btn">Home</a>
+            <a href="#profile" class="nav-btn">Our Profile</a>
+            <a href="#portfolio" class="nav-btn">Portfolio</a>
+            <a href="#message" class="nav-btn">Message Us</a>
+        </nav>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Welcome/Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Animated Background Circles -->
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Hi <span id="user-name">Guest</span>, Welcome To ZENCOMP</h1>
+            <p class="hero-subtitle">Solusi Terbaik untuk Bisnis Anda</p>
+            <div class="hero-buttons">
+                <button class="cta-btn primary">Get Started</button>
+                <button class="cta-btn secondary">Learn More</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="img/tree.png" alt="Technology Tree" class="tech-tree">
+        </div>
+    </section>
+
+    <!-- Our Profile Section -->
+    <section id="profile" class="profile-section">
+        <div class="profile-banner">
+            <div class="banner-overlay">
+                <h2 class="banner-title">Our Company Profile</h2>
+                <p class="banner-subtitle">Building the future, one innovation at a time</p>
+            </div>
+        </div>
+        
+        <div class="profile-content">
+            <div class="about-company">
+                <h3 class="section-subtitle">Tentang Perusahaan</h3>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h4>Innovation</h4>
+                        <p>Kami berkomitmen untuk terus berinovasi dalam menciptakan solusi teknologi yang memudahkan kehidupan manusia.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Team Excellence</h4>
+                        <p>Tim kami terdiri dari para profesional berpengalaman yang siap memberikan layanan terbaik untuk klien.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Global Reach</h4>
+                        <p>Dengan jaringan internasional, kami mampu melayani klien dari berbagai belahan dunia.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="vision-mission">
+                <div class="vm-container">
+                    <div class="vm-card vision">
+                        <div class="vm-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h4>Visi</h4>
+                        <p>Menjadi perusahaan teknologi terdepan yang menginspirasi dan memimpin transformasi digital di Indonesia dan Asia Tenggara.</p>
+                    </div>
+                    <div class="vm-card mission">
+                        <div class="vm-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h4>Misi</h4>
+                        <p>Mengembangkan solusi teknologi inovatif yang memberdayakan bisnis dan masyarakat untuk mencapai potensi terbaik mereka.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="company-stats">
+                <h3 class="section-subtitle">Pencapaian Kami</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="500">30</div>
+                        <div class="stat-label">Proyek Selesai</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50">29</div>
+                        <div class="stat-label">Klien Puas</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="10">5</div>
+                        <div class="stat-label">Tahun Pengalaman</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="100">4</div>
+                        <div class="stat-label">Tim Ahli</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="portfolio-banner">
+            <div class="banner-overlay">
+                <h2 class="banner-title">Our Portfolio</h2>
+                <p class="banner-subtitle">Showcasing our innovative projects and creative solutions</p>
+            </div>
+        </div>
+        
+        <div class="portfolio-content">
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                <button class="filter-btn" data-filter="ai">AI Solutions</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="img/ecomm.png" alt="E-Commerce Platform">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>E-Commerce Platform</h4>
+                                <p>Modern online shopping experience with advanced features</p>
+                                <div class="tech-stack">
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                    <span>MongoDB</span>
+                                </div>
+                                <a href="#" class="view-project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce solution with modern UI/UX</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <img src="img/fitnesstrack.png" alt="Fitness Tracking App">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Fitness Tracking App</h4>
+                                <p>Comprehensive health and fitness monitoring application</p>
+                                <div class="tech-stack">
+                                    <span>Flutter</span>
+                                    <span>Firebase</span>
+                                    <span>ML Kit</span>
+                                </div>
+                                <a href="#" class="view-project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Fitness Tracking App</h3>
+                        <p>Cross-platform mobile app for health monitoring</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <img src="img/mbanking.png" alt="Banking App Design">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Banking App Design</h4>
+                                <p>Modern and secure banking interface design</p>
+                                <div class="tech-stack">
+                                    <span>Figma</span>
+                                    <span>Adobe XD</span>
+                                    <span>Prototyping</span>
+                                </div>
+                                <a href="#" class="view-project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Banking App Design</h3>
+                        <p>User-centered design for financial applications</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="ai">
+                    <div class="portfolio-image">
+                        <img src="img/chtbot.png" alt="AI Chatbot">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>AI Chatbot</h4>
+                                <p>Intelligent customer service automation system</p>
+                                <div class="tech-stack">
+                                    <span>Python</span>
+                                    <span>TensorFlow</span>
+                                    <span>NLP</span>
+                                </div>
+                                <a href="#" class="view-project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>AI Chatbot</h4>
+                        <p>Natural language processing for customer support</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="img/corporate.png" alt="Corporate Website">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Corporate Website</h4>
+                                <p>Professional business website with modern design</p>
+                                <div class="tech-stack">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                </div>
+                                <a href="#" class="view-project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Corporate Website</h3>
+                        <p>Responsive corporate website with modern aesthetics</p>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="mobile">
+                    <div class="portfolio-image">
+                        <img src="img/fooddel.png" alt="Food Delivery App">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h4>Food Delivery App</h4>
+                                <p>Convenient food ordering and delivery platform</p>
+                                <div class="tech-stack">
+                                    <span>React Native</span>
+                                    <span>Redux</span>
+                                    <span>Google Maps</span>
+                                </div>
+                                <a href="#" class="view-project-btn">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    View Project
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Food Delivery App</h3>
+                        <p>Location-based food delivery application</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-cta">
+                <h3>Ready to Start Your Project?</h3>
+                <p>Let's discuss how we can bring your ideas to life</p>
+                <a href="#message" class="cta-btn primary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Headquarter Section -->
+    <section id="headquarters" class="headquarter-section">
+        <h2 class="section-title">Our Headquarter</h2>
+        <div class="headquarter-circles">
+            <div class="headquarter-item">
+                <div class="circle-outline">
+                    <i class="fas fa-building"></i>
+                </div>
+                <span>Jakarta</span>
+                <p class="location-desc">Kantor Pusat</p>
+            </div>
+            <div class="headquarter-item">
+                <div class="circle-outline">
+                    <i class="fas fa-mountain"></i>
+                </div>
+                <span>Bandung</span>
+                <p class="location-desc">Kantor Cabang</p>
+            </div>
+            <div class="headquarter-item">
+                <div class="circle-outline">
+                    <i class="fas fa-ship"></i>
+                </div>
+                <span>Surabaya</span>
+                <p class="location-desc">Kantor Cabang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Us Section -->
+    <section id="message" class="message-section">
+        <h2 class="section-title">Message Us</h2>
+        <div class="message-container">
+            <div class="message-form">
+                <div class="form-group">
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap">
+                    <span class="error-message" id="nama-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Lahir:</label>
+                    <input type="date" id="tanggal" name="tanggal" value="2023-04-02">
+                    <span class="error-message" id="tanggal-error"></span>
+                </div>
+                <div class="form-group">
+                    <label>Jenis Kelamin:</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="laki-laki" checked>
+                            <span>Laki-Laki</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="perempuan">
+                            <span>Perempuan</span>
+                        </label>
+                    </div>
+                    <span class="error-message" id="gender-error"></span>
+                </div>
+                <div class="form-group">
+                    <label for="pesan">Pesan:</label>
+                    <textarea id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini..." rows="4"></textarea>
+                    <span class="error-message" id="pesan-error"></span>
+                </div>
+                <button type="submit" class="submit-btn" onclick="submitForm()">
+                    <span>Submit</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="message-display">
+                <div class="current-time" id="current-time"></div>
+                <div class="submitted-info" id="submitted-info">
+                    <h4>Data yang Dikirim:</h4>
+                    <div class="info-item">
+                        <strong>Nama:</strong> <span id="display-nama">-</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Tanggal Lahir:</strong> <span id="display-tanggal">-</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Jenis Kelamin:</strong> <span id="display-gender">-</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Pesan:</strong> <span id="display-pesan">-</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>ZENCOMP</h4>
+                <p>Membangun masa depan dengan teknologi inovatif</p>
+                <div class="social-links">
+                    <a href="facebook.com"><i class="fab fa-facebook"></i></a>
+                    <a href="x.com"><i class="fab fa-twitter"></i></a>
+                    <a href="linkedin.com"><i class="fab fa-linkedin"></i></a>
+                    <a href="instagram.com"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#profile">Our Profile</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#message">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Sidoarjo, Indonesia</p>
+                <p><i class="fas fa-phone"></i> +62 831-1984-1544</p>
+                <p><i class="fas fa-envelope"></i> zentechnet1@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Created By ZN ALFAREL</p>
+        </div>
+    </footer>
+
+    <!-- User Name Popup Modal -->
+    <div id="userNameModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Selamat Datang di ZENCOMP!</h3>
+            </div>
+            <div class="modal-body">
+                <p>Silakan masukkan nama Anda untuk pengalaman yang lebih personal:</p>
+                <div class="input-group">
+                    <input type="text" id="userNameInput" placeholder="Masukkan nama Anda..." maxlength="30">
+                    <button id="submitUserName" class="submit-name-btn">
+                        <i class="fas fa-check"></i>
+                        Mulai
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
